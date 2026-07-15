@@ -1,0 +1,24 @@
+{
+  "name": "AfterClosing.Tests.EditMode",
+  "rootNamespace": "AfterClosing.Tests.EditMode",
+  "references": [
+    "AfterClosing.Core",
+    "AfterClosing.Gameplay",
+    "AfterClosing.AI",
+    "Unity.InputSystem"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

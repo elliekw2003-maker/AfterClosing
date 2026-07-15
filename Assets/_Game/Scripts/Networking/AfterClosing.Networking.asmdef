@@ -1,0 +1,17 @@
+{
+  "name": "AfterClosing.Networking",
+  "rootNamespace": "AfterClosing.Networking",
+  "references": [
+    "AfterClosing.Core",
+    "AfterClosing.Gameplay"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

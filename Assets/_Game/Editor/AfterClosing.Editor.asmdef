@@ -1,0 +1,25 @@
+{
+  "name": "AfterClosing.Editor",
+  "rootNamespace": "AfterClosing.Editor",
+  "references": [
+    "AfterClosing.Core",
+    "AfterClosing.Gameplay",
+    "AfterClosing.AI",
+    "AfterClosing.UI",
+    "Unity.AI.Navigation",
+    "Unity.Cinemachine",
+    "Unity.InputSystem",
+    "Unity.TextMeshPro"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

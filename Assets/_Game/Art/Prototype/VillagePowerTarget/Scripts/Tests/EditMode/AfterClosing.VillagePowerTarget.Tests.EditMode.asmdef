@@ -1,0 +1,21 @@
+{
+  "name": "AfterClosing.VillagePowerTarget.Tests.EditMode",
+  "rootNamespace": "AfterClosing.VillagePowerTarget.Tests.EditMode",
+  "references": [
+    "AfterClosing.VillagePowerTarget"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 211b328f06d5cf046b7177888d2d8bbb, type: 3}
+  m_Name: AuditorBasic
+  m_EditorClassIdentifier: AfterClosing.AI::AfterClosing.AI.AIArchetypeDefinition
+  _id: auditor_basic
+  _patrolSpeed: 2.25
+  _approachSpeed: 3.5
+  _transportSpeed: 1.75
+  _visionDistance: 12
+  _visionAngle: 100
+  _hearingSensitivity: 1
+  _perceptionInterval: 0.1
+  _noiseMemoryDuration: 5
+  _scanDuration: 1.25
+  _captureDistance: 1.25
+  _captureDuration: 0.8
+  _investigateDuration: 4
+  _inspectMismatchDuration: 3
+  _searchDuration: 6
+  _returnToRouteTimeout: 8

@@ -1,0 +1,18 @@
+{
+  "name": "AfterClosing.UI",
+  "rootNamespace": "AfterClosing.UI",
+  "references": [
+    "AfterClosing.Core",
+    "AfterClosing.Gameplay",
+    "Unity.TextMeshPro"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

@@ -1,0 +1,22 @@
+{
+  "name": "AfterClosing.Tests.PlayMode",
+  "rootNamespace": "AfterClosing.Tests.PlayMode",
+  "references": [
+    "AfterClosing.Core",
+    "AfterClosing.Gameplay",
+    "AfterClosing.AI",
+    "Unity.Cinemachine"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

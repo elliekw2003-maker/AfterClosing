@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e3f11b9493bacd4fb42ba2a14b763b3, type: 3}
+  m_Name: DisplayItem
+  m_EditorClassIdentifier: AfterClosing.Gameplay::AfterClosing.Gameplay.Classification.ClassificationDefinition
+  _id: classification_display_item
+  _type: 1
+  _displayName: Display Item
+  _icon: {fileID: 0}
+  _defaultDuration: 60
+  _category: 2
+  _allowsEmployeeArea: 0
+  _canBeCollectedByRecoveryCart: 0
+  _canBePlacedOnDisplay: 1
+  _invalidSuspicionAmount: 12
+  _destination: 1

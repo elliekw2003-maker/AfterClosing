@@ -1,0 +1,150 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bdf83ec773cea57478ae04cb1809a816, type: 3}
+  m_Name: VerticalSliceSchedule
+  m_EditorClassIdentifier: AfterClosing.Gameplay::AfterClosing.Gameplay.Store.StoreScheduleDefinition
+  _openDuration: 360
+  _closingWarningDuration: 90
+  _closedDuration: 480
+  _announcementCues:
+  - _id: open_welcome
+    _phase: 0
+    _timeFromPhaseStart: 0
+    _subtitle: STARWAY MARKET is now open.
+    _displayDuration: 3
+    _audioClip: {fileID: 0}
+  - _id: closing_warning
+    _phase: 1
+    _timeFromPhaseStart: 0
+    _subtitle: The store closes in 90 seconds. Please proceed to checkout.
+    _displayDuration: 4
+    _audioClip: {fileID: 0}
+  - _id: closing_final
+    _phase: 1
+    _timeFromPhaseStart: 60
+    _subtitle: All public aisles will close shortly.
+    _displayDuration: 3.5
+    _audioClip: {fileID: 0}
+  - _id: closed
+    _phase: 2
+    _timeFromPhaseStart: 0
+    _subtitle: The store is closed. Night settlement is now in progress.
+    _displayDuration: 4
+    _audioClip: {fileID: 0}
+  _lightingCues:
+  - _id: lighting_open
+    _phase: 0
+    _timeFromPhaseStart: 0
+    _keyLightMultiplier: 1
+    _aisleLightMultiplier: 1
+    _emergencyLightsActive: 0
+    _transitionDuration: 0.2
+    _ambientSky: {r: 0.25, g: 0.32, b: 0.42, a: 1}
+    _ambientEquator: {r: 0.16, g: 0.18, b: 0.22, a: 1}
+    _ambientGround: {r: 0.08, g: 0.09, b: 0.11, a: 1}
+  - _id: lighting_warning
+    _phase: 1
+    _timeFromPhaseStart: 0
+    _keyLightMultiplier: 0.72
+    _aisleLightMultiplier: 0.32
+    _emergencyLightsActive: 0
+    _transitionDuration: 6
+    _ambientSky: {r: 0.16, g: 0.19, b: 0.25, a: 1}
+    _ambientEquator: {r: 0.09, g: 0.1, b: 0.14, a: 1}
+    _ambientGround: {r: 0.035, g: 0.04, b: 0.055, a: 1}
+  - _id: lighting_closed
+    _phase: 2
+    _timeFromPhaseStart: 0
+    _keyLightMultiplier: 0.18
+    _aisleLightMultiplier: 0
+    _emergencyLightsActive: 1
+    _transitionDuration: 2.5
+    _ambientSky: {r: 0.035, g: 0.055, b: 0.08, a: 1}
+    _ambientEquator: {r: 0.025, g: 0.03, b: 0.045, a: 1}
+    _ambientGround: {r: 0.008, g: 0.012, b: 0.02, a: 1}
+  _deviceCues:
+  - _id: door_open
+    _channel: StaffDoor
+    _phase: 0
+    _timeFromPhaseStart: 0
+    _active: 0
+  - _id: door_warning
+    _channel: StaffDoor
+    _phase: 1
+    _timeFromPhaseStart: 0
+    _active: 0
+  - _id: door_closed
+    _channel: StaffDoor
+    _phase: 2
+    _timeFromPhaseStart: 0
+    _active: 1
+  - _id: foot_open
+    _channel: HumanFootTraffic
+    _phase: 0
+    _timeFromPhaseStart: 0
+    _active: 1
+  - _id: foot_warning
+    _channel: HumanFootTraffic
+    _phase: 1
+    _timeFromPhaseStart: 0
+    _active: 1
+  - _id: foot_closed
+    _channel: HumanFootTraffic
+    _phase: 2
+    _timeFromPhaseStart: 0
+    _active: 0
+  - _id: cart_open
+    _channel: ShoppingCartTraffic
+    _phase: 0
+    _timeFromPhaseStart: 0
+    _active: 1
+  - _id: cart_warning
+    _channel: ShoppingCartTraffic
+    _phase: 1
+    _timeFromPhaseStart: 0
+    _active: 1
+  - _id: cart_closed
+    _channel: ShoppingCartTraffic
+    _phase: 2
+    _timeFromPhaseStart: 0
+    _active: 0
+  - _id: toy_open
+    _channel: ToyDemo
+    _phase: 0
+    _timeFromPhaseStart: 0
+    _active: 1
+  - _id: toy_warning
+    _channel: ToyDemo
+    _phase: 1
+    _timeFromPhaseStart: 0
+    _active: 0
+  - _id: toy_closed
+    _channel: ToyDemo
+    _phase: 2
+    _timeFromPhaseStart: 0
+    _active: 0
+  _aiActivationCues:
+  - _id: ai_open
+    _channel: StoreAI
+    _phase: 0
+    _timeFromPhaseStart: 0
+    _active: 0
+  - _id: ai_warning
+    _channel: StoreAI
+    _phase: 1
+    _timeFromPhaseStart: 0
+    _active: 0
+  - _id: ai_closed
+    _channel: StoreAI
+    _phase: 2
+    _timeFromPhaseStart: 0
+    _active: 1

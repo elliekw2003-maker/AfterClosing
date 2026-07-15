@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 50906c6cba01f6246b2452611c35cf54, type: 3}
+  m_Name: VisualTargetSmokeTestData
+  m_EditorClassIdentifier: AfterClosing.Gameplay::AfterClosing.Gameplay.Debugging.VisualTargetSmokeTestData
+  _gameplayPlayerHeight: 1.6
+  _blenderTinyfolkHeight: 1.6034482
+  _batteryHeight: 1.921794
+  _sodaCanHeight: 3.9912286
+  _cerealBoxHeight: 8.005248
+  _closerHeight: 9.598677
+  _fullShelfFitsGameCamera: 0
+  _sourceMaterialCount: 36
+  _remappedMaterialCount: 36
+  _unmappedMaterialNames: []
